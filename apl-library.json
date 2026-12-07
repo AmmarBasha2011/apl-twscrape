@@ -1,0 +1,20 @@
+{
+  "name": "twscrape",
+  "package": "twscrape",
+  "version": "1.0.0",
+  "title": "مكتبة twscrape — مكتبة twscrape للغة APL للغة APL",
+  "description": "مكتبة twscrape للغة APL. كلمات عربية للغة APL تلف حزمة twscrape.",
+  "entry": "twscrape_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twscrape"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twscrape"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twscrape"
+}
