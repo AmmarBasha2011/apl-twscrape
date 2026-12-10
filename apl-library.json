@@ -3,7 +3,7 @@
  "package": "twscrape",
  "version": "1.0.0",
  "title": "مكتبة twscrape للغة APL",
- "description": "مكتبة twscrape للغة APL. كلمات عربية للغة APL تلف حزمة twscrape.",
+ "description": "جمع منشورات منصّة إكس عبر واجهتها بأسماء عربية: الحسابات والبحث.",
  "entry": "twscrape_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
